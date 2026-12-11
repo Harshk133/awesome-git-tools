@@ -236,6 +236,12 @@ https://gitfut.com/username
 
 Turn Your GitHub profile stats into a FIFA player card!
 
+## gitfit
+
+https://github.com/engincanklmci/gitfit
+
+Score a GitHub profile out of 100 and get the fixes ranked by value, from one zero-dependency Node file. Built with AI assistance.
+
 ---
 
 # ❤️ Contributing
