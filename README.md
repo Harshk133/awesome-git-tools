@@ -220,6 +220,12 @@ https://repobeats.axiom.co/
 
 Beautiful repository activity graphs and statistics.
 
+## Gitropolis
+
+https://github.com/Feynman-13/gitropolis
+
+Zero-dependency CLI + browser app that turns any Git repository into an offline, interactive isometric city HTML with a commit timeline, traffic and contributor landmarks.
+
 ---
 
 # 👤 GitHub Profiles
