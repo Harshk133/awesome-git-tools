@@ -156,6 +156,14 @@ AI coding companion for exploring and understanding codebases.
 
 ---
 
+## Orkas
+
+https://orkas.ai/?source=gh_gittools
+
+Local-first desktop workspace for exploring a Git repository with Claude Code, Codex, or OpenCode. Keep the project files and review notes together while preparing code changes.
+
+---
+
 # 💻 Development
 
 ## GitHub.dev
